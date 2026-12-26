@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chatmate-official.github.io/Chat-mate-website-/sitemap.xml
